@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Book My Turf</string>
+    <string name="logintext"><a href="activity_sign_up.xml" />Not have an account yet? SignUp Here</string>
+</resources>

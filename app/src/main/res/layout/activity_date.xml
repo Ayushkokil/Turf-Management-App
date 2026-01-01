@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+    <TextView
+        android:id="@+id/texttime"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp"
+        android:text="Select Date:"
+        android:textAlignment="center"
+        android:textColor="@color/MediumSeaGreen"
+        android:textSize="30dp"
+        android:textStyle="bold">
+
+    </TextView>
+
+    <com.harrywhewell.scrolldatepicker.DayScrollDatePicker
+        android:id="@+id/daydatepicker"
+        android:layout_width="match_parent"
+        android:layout_height="111dp"
+        android:layout_margin="20dp"
+        android:background="@color/MediumSeaGreen"
+        android:layout_marginTop="20dp" />
+
+
+    <TextView
+        android:id="@+id/b1"
+        android:layout_width="350dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="20dp"
+        android:text="Select Time: "
+        android:textAlignment="center"
+        android:layout_marginLeft="30dp"
+        android:textColor="@color/MediumSeaGreen"
+
+        android:textStyle="bold"
+        android:textSize="30dp">
+
+    </TextView>
+
+    <ListView
+        android:id="@+id/list1"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:divider="@color/black"
+        android:listSelector="@color/MediumSeaGreen"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginRight="30dp"
+        android:background="@color/white">
+
+    </ListView>
+
+
+
+    <TextView
+        android:id="@+id/textret"
+        android:layout_width="match_parent"
+        android:layout_height="39dp"
+        android:layout_marginTop="30dp"
+        android:textAlignment="center"
+        android:textColor="@color/MediumSeaGreen"
+        android:textSize="15dp"
+        android:textStyle="bold">
+
+    </TextView>
+
+    <TextView
+        android:id="@+id/textretdate"
+        android:layout_width="match_parent"
+        android:layout_height="31dp"
+        android:layout_marginTop="30dp"
+        android:textAlignment="center"
+        android:textColor="@color/MediumSeaGreen"
+        android:textSize="15dp"
+        android:textStyle="bold">
+
+    </TextView>
+
+
+    <Button
+        android:id="@+id/pay"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@color/MediumSeaGreen"
+        android:layout_margin="40dp"
+        android:text="pay"
+        android:textColor="@color/white"></Button>
+</LinearLayout>

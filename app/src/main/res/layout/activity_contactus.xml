@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_height="fill_parent"
+    android:layout_width="fill_parent"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:layout_width="150dp"
+        android:layout_height="130dp"
+        android:layout_marginTop="100dp"
+        android:drawableStart="@drawable/location"
+        android:id="@+id/tv1">
+
+    </TextView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/MediumSeaGreen"
+        android:text="CONTACT US"
+        android:textSize="35dp"
+        android:id="@+id/txt"
+        android:gravity="center"
+        android:textStyle="bold">
+
+    </TextView>
+
+    <TextView
+        android:id="@+id/t1"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100dp"
+        android:text="Sportingo Turf"
+        android:layout_marginLeft="200dp"
+        android:textColor="@color/black"
+        android:textSize="20dp">
+
+    </TextView>
+    <TextView
+        android:id="@+id/t2"
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="125dp"
+        android:text="6/1082,2nd floor, malabar arcade,Bypass junction,\n Panthhrumkavu,Kerala\n 673019"
+        android:layout_marginLeft="200dp"
+        android:textSize="15dp">
+
+    </TextView>
+    <TextView
+        android:layout_width="150dp"
+        android:layout_height="130dp"
+        android:layout_marginTop="250dp"
+        android:drawableStart="@drawable/contact"
+        android:layout_marginLeft="10dp"
+        android:id="@+id/tv2">
+
+    </TextView>
+    <TextView
+        android:id="@+id/t3"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="270dp"
+        android:text="Call us for support"
+        android:layout_marginLeft="200dp"
+        android:textColor="@color/black"
+        android:textSize="20dp">
+
+    </TextView>
+    <TextView
+        android:id="@+id/t4"
+        android:layout_width="200dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="290dp"
+        android:text="+91 8822761421"
+        android:layout_marginLeft="200dp"
+        android:textSize="15dp">
+
+    </TextView>
+    <TextView
+        android:layout_width="150dp"
+        android:layout_height="130dp"
+        android:layout_marginTop="410dp"
+        android:drawableStart="@drawable/email"
+        android:id="@+id/tv3">
+
+    </TextView>
+    <TextView
+        android:id="@+id/t5"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="430dp"
+        android:text="Email us"
+        android:layout_marginLeft="200dp"
+        android:textColor="@color/black"
+        android:textSize="20dp">
+
+    </TextView>
+    <TextView
+        android:id="@+id/t6"
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="450dp"
+        android:text="info@myturf.com"
+        android:layout_marginLeft="200dp"
+        android:textSize="15dp">
+
+    </TextView>
+
+
+</RelativeLayout>

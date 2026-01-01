@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "49029151993",
+    "project_id": "sportingoturf-d00b2",
+    "storage_bucket": "sportingoturf-d00b2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49029151993:android:f1de7186742fc1e581f628",
+        "android_client_info": {
+          "package_name": "com.example.sportinggo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE5FKNSeMkmZXlRDNlx-QdYJaVM4IxUF0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

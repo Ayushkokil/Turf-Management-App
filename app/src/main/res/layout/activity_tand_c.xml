@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_height="fill_parent"
+    android:layout_width="fill_parent"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/MediumSeaGreen"
+        android:text="Terms And Conditions"
+        android:textSize="35dp"
+        android:id="@+id/txt"
+        android:gravity="center"
+        android:textStyle="bold"></TextView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginTop="100dp"
+        android:textColor="@color/black"
+        android:text="i)Any damage causes during your booking will be your responsibility.\n\nii)You are responsible for providing accurate personal information during registration.
+        \n\niii)Smoking and alcohol consumption is strictly not allowed.\n\niv)Fees for booking cancelled upto 2 hours before the match date will be 50%of transaction value.
+         \n\nv)Player is responsible fir their own safety during gameplay.\n\nvi)Player must respect the allocated time slot.
+           \n\nvii)Any damage caused to the playground equipment or property will be the players responsibility "
+        android:textSize="20dp"
+        android:id="@+id/txt1">
+    </TextView>
+
+
+
+
+</RelativeLayout>

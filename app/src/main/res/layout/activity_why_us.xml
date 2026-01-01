@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_height="fill_parent"
+    android:layout_width="fill_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginTop="150dp"
+        android:layout_marginLeft="50dp"
+        android:drawableStart="@drawable/baseline_question_mark_24"
+        android:id="@+id/tv1">
+
+    </TextView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/MediumSeaGreen"
+        android:text="WHY US?"
+        android:textSize="35dp"
+        android:id="@+id/txt"
+        android:gravity="center"
+        android:textStyle="bold">
+    </TextView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginTop="100dp"
+        android:textColor="@color/black"
+        android:text="i)User friendly interface for easy navigation.\n\nii)Easy online booking.
+        \n\niii)saves time of player.\n\niv)Real time avilability.\n\nv)instant booking confirmation.
+        \n\nvi)Customer review and feedback.\n\nvii)Easy booking management.\n\nviii)Detailed turf information
+        \n\nix)Secure payment."
+        android:textSize="20dp"
+        android:id="@+id/txt1">
+    </TextView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_marginTop="600dp"
+        android:textColor="@color/MediumSeaGreen"
+        android:text="------------------------------****------------------------------"
+        android:textSize="20dp"
+        android:id="@+id/tv0">
+
+    </TextView>
+
+
+
+
+
+</RelativeLayout>
